@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ========================================
+       DBSkill Professional Identity Palette
+       ======================================== */
+
+    /* Background */
+    --background: 210 20% 98%;
+    --foreground: 215 25% 18%;
+
+    /* Card */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 18%;
+
+    /* ========================================
+       PRIMARY — Deep Institutional Blue
+       NOT funny blue, NOT startup blue
+       ======================================== */
+
+    --primary: 215 85% 32%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary */
+    --secondary: 210 20% 95%;
+    --secondary-foreground: 215 25% 18%;
+
+    /* Muted */
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 12% 40%;
+
+    /* Accent (very subtle steel tone) */
+    --accent: 210 20% 94%;
+    --accent-foreground: 215 25% 18%;
+
+    /* Destructive */
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders */
+    --border: 210 18% 88%;
+    --input: 210 18% 88%;
+
+    /* Focus ring */
+    --ring: 215 85% 32%;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    /* Charts (professional tones) */
+    --chart-1: 215 85% 32%;
+    --chart-2: 210 30% 45%;
+    --chart-3: 210 20% 60%;
+    --chart-4: 215 40% 50%;
+    --chart-5: 210 15% 55%;
+
+    /* ========================================
+       DBSkill Extended Tokens
+       ======================================== */
+
+    --brand-primary: #1e3a8a; /* main button color */
+    --brand-primary-hover: #1e40af;
+    --brand-primary-active: #1d4ed8;
+
+    --brand-neutral-900: #0f172a;
+    --brand-neutral-700: #334155;
+    --brand-neutral-500: #64748b;
+    --brand-neutral-300: #cbd5e1;
+    --brand-neutral-100: #f1f5f9;
+
+    --brand-bg: #f8fafc;
+
+    --brand-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --brand-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --brand-shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+  }
+
+  .dark {
+    --background: 222 30% 8%;
+    --foreground: 210 20% 96%;
+
+    --card: 222 30% 10%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 222 30% 10%;
+    --popover-foreground: 210 20% 96%;
+
+    --primary: 215 85% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 20% 16%;
+    --secondary-foreground: 210 20% 96%;
+
+    --muted: 222 20% 16%;
+    --muted-foreground: 210 10% 65%;
+
+    --accent: 222 20% 16%;
+    --accent-foreground: 210 20% 96%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 20% 20%;
+    --input: 222 20% 20%;
+
+    --ring: 215 85% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
